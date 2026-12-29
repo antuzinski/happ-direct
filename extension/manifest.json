@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Happ Direct",
+  "description": "Добавляет домен текущей вкладки в Direct и перезапускает Happ для Windows.",
+  "version": "1.0.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0cgrZZ5NmgRmNeiF5MAUMOIj/HUVMbJzPdruGHEkvoaeVAIT4Ob3QzGISYuBy6O4pDbQ+SRSxQfBAIvIYko1qnORM8mNdAajPFixY5TsMNNSsXdiCWwztYbVCdPYlpUbJ04K10uWPQUElnA964dOuA5LoTAEdluus7TkfT2ZJevhK98W8QsrDXsArJlz0CFQ8EraGJzp+zYVD4KUt+NMVAMMxH9nKl+VAdAdLm5o6v06E7qG7SV5Rt+0J79vooEU9pUzEzjscbCvq1KV1EUxRVJOQbIkTn0+c1MU75PNqALqu0x0YVn/E59Y2B87aFMtgTs9fNiSNxF3bOca+q4N9wIDAQAB",
+  "permissions": ["activeTab", "nativeMessaging"],
+  "background": { "service_worker": "worker.js" },
+  "action": { "default_title": "Добавить сайт в Direct и перезапустить Happ" },
+  "icons": { "16": "16.png", "32": "32.png", "48": "48.png", "128": "128.png" }
+}
